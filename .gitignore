@@ -1,0 +1,10 @@
+.env
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+*.local
+*.zip
+*.bak
+*_private*
+*_secret*
