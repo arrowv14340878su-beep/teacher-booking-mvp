@@ -1,0 +1,74 @@
+[
+  {
+    "id": "demo-001",
+    "date": "2026-02-18",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "type": "KET",
+    "durationMin": 90,
+    "priceYuan": 300,
+    "booked": false,
+    "studentName": null,
+    "studentPhone": null
+  },
+  {
+    "id": "demo-002",
+    "date": "2026-02-18",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "type": "PET",
+    "durationMin": 120,
+    "priceYuan": 350,
+    "booked": true,
+    "studentName": "Demo Student A",
+    "studentPhone": "138XXXXXXXX"
+  },
+  {
+    "id": "demo-003",
+    "date": "2026-02-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "type": "FCE",
+    "durationMin": 120,
+    "priceYuan": 400,
+    "booked": false,
+    "studentName": null,
+    "studentPhone": null
+  },
+  {
+    "id": "demo-004",
+    "date": "2026-02-20",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "type": "KET",
+    "durationMin": 90,
+    "priceYuan": 300,
+    "booked": true,
+    "studentName": "Demo Student B",
+    "studentPhone": "139XXXXXXXX"
+  },
+  {
+    "id": "demo-005",
+    "date": "2026-02-22",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "type": "FCE",
+    "durationMin": 120,
+    "priceYuan": 400,
+    "booked": true,
+    "studentName": "Demo Student C",
+    "studentPhone": "137XXXXXXXX"
+  },
+  {
+    "id": "demo-006",
+    "date": "2026-02-22",
+    "startTime": "15:30",
+    "endTime": "17:00",
+    "type": "KET",
+    "durationMin": 90,
+    "priceYuan": 300,
+    "booked": false,
+    "studentName": null,
+    "studentPhone": null
+  }
+]
